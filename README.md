@@ -120,7 +120,7 @@ Ayrıntı: `SECURITY.md`.
 
 ### Solidity Reentrancy Güvenliği: 7 Adımda Güvenli Smart Contract Tasarımı
 
-https://www.mehmet-ozdemir.com.tr/solidity-reentrancy-guvenligi/
+https://www.mehmet-ozdemir.com.tr/solidity-reentrancy-guvenligi-7-adimda-guvenli-smart-contract-tasarimi/
 
 ### Solidity Upgradeable Smart Contract: 7 Adımda Güvenli Proxy Tasarlama Rehberi
 
